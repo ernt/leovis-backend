@@ -1,0 +1,4 @@
+# frozen_string_literal: true
+
+Devise.secret_key = '3822f6b74f65fe904fa209107e5752f26258625239c115dbedf26d46cb9a8af035a2b7b7d495d00d491c317982fe33ffb8f46501d3cd045bb450c5d4b92797b6'
+Devise.email_regexp = Spree::Config[:default_email_regexp]
