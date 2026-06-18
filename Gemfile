@@ -56,6 +56,6 @@ gem "solidus_admin", ">= 0.2"
 
 gem "solidus_auth_devise", "~> 2.6"
 
-gem "tailwindcss-rails", "~> 3.0"
+gem "tailwindcss-rails", "~> 4.6"
 
 gem "ruby-lsp", "~> 0.26.9"
